@@ -1,5 +1,7 @@
 # rag-eval-harness
 
+[![pytest on main](https://github.com/adityakarchi2117/rag-eval-harness/actions/workflows/tests.yml/badge.svg?branch=main&event=push)](https://github.com/adityakarchi2117/rag-eval-harness/actions/workflows/tests.yml)
+
 A Python RAG API and evaluation harness for measuring retrieval quality, judge agreement and bias, prompt-injection defenses, and semantic cache trade-offs. The app ingests a local corpus and returns answers with source chunks. It runs with a deterministic extractive mock when no LLM key is configured.
 
 ## Architecture
