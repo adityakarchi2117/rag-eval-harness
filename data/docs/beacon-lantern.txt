@@ -1,0 +1,12 @@
+Beacon L4 lantern manual
+
+Charge the Beacon L4 battery through its USB-C port with a 5-volt adapter rated for at least 2 amps.
+A steady green status light means the battery is fully charged.
+A pulsing amber status light means the lantern is still charging.
+An empty Beacon L4 battery typically takes four hours to charge at room temperature.
+
+Hold the power button for two seconds to turn the lantern on or off.
+While the lantern is on, tap the button once to cycle through low, medium, and high brightness.
+On low brightness, a full battery lasts up to 18 hours.
+The lantern can withstand splashes of water.
+Keep the USB-C cover closed outdoors and avoid submerging the lantern.

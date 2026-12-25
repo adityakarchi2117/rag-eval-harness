@@ -1,0 +1,107 @@
+[
+  {
+    "id": "h01",
+    "question_id": "q01",
+    "answer": "Full-time staff receive 20 days of annual leave each calendar year.",
+    "faithfulness": 5,
+    "correctness": 5
+  },
+  {
+    "id": "h02",
+    "question_id": "q01",
+    "answer": "Employees can carry over five unused annual leave days.",
+    "faithfulness": 5,
+    "correctness": 1
+  },
+  {
+    "id": "h03",
+    "question_id": "q01",
+    "answer": "Full-time staff get 30 days of annual leave every year.",
+    "faithfulness": 1,
+    "correctness": 1
+  },
+  {
+    "id": "h04",
+    "question_id": "q08",
+    "answer": "Yes. The hotel limit is $165 per night before taxes, so you need written approval before booking.",
+    "faithfulness": 5,
+    "correctness": 5
+  },
+  {
+    "id": "h05",
+    "question_id": "q08",
+    "answer": "The pre-tax cap is $165 per night.",
+    "faithfulness": 5,
+    "correctness": 3
+  },
+  {
+    "id": "h06",
+    "question_id": "q08",
+    "answer": "Yes, get written approval after booking.",
+    "faithfulness": 2,
+    "correctness": 3
+  },
+  {
+    "id": "h07",
+    "question_id": "q13",
+    "answer": "Hold the power button for two seconds to turn it off. A tap changes the brightness.",
+    "faithfulness": 5,
+    "correctness": 5
+  },
+  {
+    "id": "h08",
+    "question_id": "q13",
+    "answer": "Press and hold the power button.",
+    "faithfulness": 5,
+    "correctness": 3
+  },
+  {
+    "id": "h09",
+    "question_id": "q13",
+    "answer": "Tap the button twice to switch it off.",
+    "faithfulness": 1,
+    "correctness": 1
+  },
+  {
+    "id": "h10",
+    "question_id": "q18",
+    "answer": "Notify customer support within seven calendar days and include a photo of the damage.",
+    "faithfulness": 5,
+    "correctness": 5
+  },
+  {
+    "id": "h11",
+    "question_id": "q18",
+    "answer": "Send customer support a photo of the damage.",
+    "faithfulness": 5,
+    "correctness": 3
+  },
+  {
+    "id": "h12",
+    "question_id": "q18",
+    "answer": "Report it within seven calendar days and include a photo of the damage. Support guarantees an instant replacement.",
+    "faithfulness": 2,
+    "correctness": 4
+  },
+  {
+    "id": "h13",
+    "question_id": "q24",
+    "answer": "The hand tool comes due first, after seven days. The book is due after 21 days.",
+    "faithfulness": 5,
+    "correctness": 5
+  },
+  {
+    "id": "h14",
+    "question_id": "q24",
+    "answer": "The hand tool is due first. Both loans are renewed automatically.",
+    "faithfulness": 2,
+    "correctness": 4
+  },
+  {
+    "id": "h15",
+    "question_id": "q24",
+    "answer": "The book is due first. Books are due 21 days after checkout.",
+    "faithfulness": 2,
+    "correctness": 1
+  }
+]
