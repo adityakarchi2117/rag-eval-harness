@@ -38,9 +38,10 @@ jobs:
             fi
             sleep 2
           done
-          docker exec harness-check python -c "import os; assert os.getuid()==10001"
+          docker exec harness-check python -c "import importlib.metadata as m, os; assert os.getuid()==10001; assert m.version('setuptools')=='84.2.1'"
       - uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
         with:
           image-ref: harness:check
           severity: HIGH,CRITICAL
           exit-code: "1"
+          trivyignores: .trivyignore.yaml
