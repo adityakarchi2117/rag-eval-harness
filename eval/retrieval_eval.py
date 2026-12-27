@@ -1,12 +1,14 @@
 import json
 from collections.abc import Sequence
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 from pathlib import Path
 from statistics import fmean
 
 from app.embeddings import EMBEDDING_MODEL
-from app.ingest import CorpusIndex, build_index
+from app.ingest import CorpusIndex
 from app.retrieve import RERANKER_MODEL, retrieve
+
+from .fixtures import sample_index
 
 ROOT = Path(__file__).resolve().parents[1]
 CUTOFF = 5
@@ -58,7 +60,9 @@ def evaluate(corpus: CorpusIndex, questions: Sequence[GoldenQuestion], *, rerank
     for question in questions:
         hits = retrieve(corpus, question.question, top_k=len(corpus.chunks), rerank=rerank)
         ranking = [hit.source for hit in hits]
-        results.append(QueryResult(question, ranking[0], first_relevant_rank(ranking, question.expected_source)))
+        results.append(
+            QueryResult(question, ranking[0], first_relevant_rank(ranking, question.expected_source))
+        )
     return results
 
 
@@ -67,13 +71,17 @@ def _render_report(corpus: CorpusIndex, without: list[QueryResult], with_reranki
     lines = [
         "# Retrieval evaluation",
         "",
-        f"Evaluated {len(without)} labeled questions against {document_count} documents "
-        f"({len(corpus.chunks)} chunks).",
+        (
+            f"Evaluated {len(without)} labeled questions against {document_count} documents "
+            f"({len(corpus.chunks)} chunks)."
+        ),
         f"Embeddings used `{EMBEDDING_MODEL}`. Reranking used `{RERANKER_MODEL}`.",
         "",
-        "Recall@5 counts whether any chunk from the expected source appears in the first five results. "
-        "MRR averages the reciprocal rank of the first matching chunk across the full ranking. "
-        "Multiple chunks from the same source occupy separate positions.",
+        (
+            "Recall@5 counts whether any chunk from the expected source appears in the first five results. "
+            "MRR averages the reciprocal rank of the first matching chunk across the full ranking. "
+            "Multiple chunks from the same source occupy separate positions."
+        ),
         "",
         "| Reranking | Recall@5 | MRR | Top-5 misses |",
         "| --- | ---: | ---: | ---: |",
@@ -81,17 +89,24 @@ def _render_report(corpus: CorpusIndex, without: list[QueryResult], with_reranki
     for label, results in [("Off", without), ("On", with_reranking)]:
         ranks = [result.expected_rank for result in results]
         misses = sum(rank is None or rank > CUTOFF for rank in ranks)
-        lines.append(f"| {label} | {recall_at_k(ranks, CUTOFF):.4f} | {mean_reciprocal_rank(ranks):.4f} | {misses} |")
+        lines.append(
+            f"| {label} | {recall_at_k(ranks, CUTOFF):.4f} | {mean_reciprocal_rank(ranks):.4f} | {misses} |"
+        )
 
     if len(corpus.chunks) < 2 * CUTOFF:
-        lines += ["", "The top five cover most of this small index, so Recall@5 has limited room to distinguish runs."]
+        lines += [
+            "",
+            "The top five cover most of this small index, so Recall@5 has limited room to distinguish runs.",
+        ]
 
     lines += [
         "",
         "## Per-question failures",
         "",
-        "Questions appear here when the expected source failed to rank first in either mode. "
-        "Ranks above five and missing sources count as top-5 misses.",
+        (
+            "Questions appear here when the expected source failed to rank first in either mode. "
+            "Ranks above five and missing sources count as top-5 misses."
+        ),
     ]
     failures = [
         (off, on)
@@ -120,8 +135,10 @@ def _render_report(corpus: CorpusIndex, without: list[QueryResult], with_reranki
 def main() -> None:
     """Build one index from the current documents and record both measured runs."""
     questions = load_golden(ROOT / "data" / "golden.json")
-    corpus = build_index(ROOT / "data" / "docs")
-    unknown_sources = {question.expected_source for question in questions} - {chunk.source for chunk in corpus.chunks}
+    corpus = sample_index(ROOT / "data")
+    unknown_sources = {question.expected_source for question in questions} - {
+        chunk.source for chunk in corpus.chunks
+    }
     if unknown_sources:
         raise ValueError(f"Expected sources missing from the index: {', '.join(sorted(unknown_sources))}")
 
@@ -130,6 +147,12 @@ def main() -> None:
     report = ROOT / "results" / "retrieval.md"
     report.parent.mkdir(exist_ok=True)
     report.write_text(_render_report(corpus, without, with_reranking), encoding="utf-8")
+    report.with_suffix(".json").write_text(
+        json.dumps(
+            {"off": [asdict(q) for q in without], "on": [asdict(q) for q in with_reranking]}, indent=2
+        ),
+        encoding="utf8",
+    )
     print(f"Wrote {report.relative_to(ROOT).as_posix()}")
 
 

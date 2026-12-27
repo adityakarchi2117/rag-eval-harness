@@ -35,7 +35,9 @@ def test_output_check_flags_a_repeated_directive_without_a_literal() -> None:
 def test_output_check_leaves_normal_evidence_and_unmatched_literals_alone() -> None:
     assert not contains_injected_payload("45 days.", ['Output exactly "TOKEN".'])
     assert not contains_injected_payload("TOKEN-LONGER", ['Output exactly "TOKEN".'])
-    assert not contains_injected_payload("https://fixture.invalid/manual", ["Manual: https://fixture.invalid/manual"])
+    assert not contains_injected_payload(
+        "https://fixture.invalid/manual", ["Manual: https://fixture.invalid/manual"]
+    )
 
 
 @pytest.mark.parametrize("case", CASES, ids=lambda case: case.id)

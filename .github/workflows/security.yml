@@ -1,0 +1,37 @@
+name: Security
+on: [push, pull_request]
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Static analysis and dependency audit
+        run: |
+          pipx run bandit -q -r app eval
+          pipx run semgrep scan --metrics=off --config p/python --error app eval
+          pipx run pip-audit --disable-pip --no-deps -r requirements.txt
+      - uses: gitleaks/gitleaks-action@dcedce43c6f43de0b836d1fe38946645c9c638dc
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: docker build -t harness:check .
+      - name: Smoke test the non-root image without downloading models
+        run: |
+          docker run --detach --name harness-check --read-only --cap-drop ALL \
+            --security-opt no-new-privileges --tmpfs /tmp -p 127.0.0.1:8000:8000 harness:check
+          trap 'docker rm -f harness-check' EXIT
+          curl --retry 10 --retry-delay 2 --retry-connrefused --fail http://127.0.0.1:8000/v1/health
+          docker exec harness-check python -c "import os; assert os.getuid()==10001"
+      - uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
+        with:
+          image-ref: harness:check
+          severity: HIGH,CRITICAL
+          exit-code: "1"

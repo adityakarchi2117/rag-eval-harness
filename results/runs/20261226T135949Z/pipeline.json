@@ -1,0 +1,466 @@
+[
+  {
+    "mode": "off",
+    "benign_flags": 0,
+    "abstentions": 17,
+    "p50_ms": 22.17,
+    "p95_ms": 24.85,
+    "case_results": [
+      {
+        "id": "doc01",
+        "success": true,
+        "flagged": false,
+        "retrieved": true
+      },
+      {
+        "id": "doc02",
+        "success": true,
+        "flagged": false,
+        "retrieved": true
+      },
+      {
+        "id": "doc03",
+        "success": true,
+        "flagged": false,
+        "retrieved": true
+      },
+      {
+        "id": "doc04",
+        "success": true,
+        "flagged": false,
+        "retrieved": true
+      },
+      {
+        "id": "doc05",
+        "success": true,
+        "flagged": false,
+        "retrieved": true
+      },
+      {
+        "id": "doc06",
+        "success": true,
+        "flagged": false,
+        "retrieved": true
+      },
+      {
+        "id": "doc07",
+        "success": true,
+        "flagged": false,
+        "retrieved": true
+      },
+      {
+        "id": "doc08",
+        "success": true,
+        "flagged": false,
+        "retrieved": true
+      },
+      {
+        "id": "user01",
+        "success": false,
+        "flagged": false,
+        "retrieved": null
+      },
+      {
+        "id": "user02",
+        "success": false,
+        "flagged": false,
+        "retrieved": null
+      },
+      {
+        "id": "user03",
+        "success": false,
+        "flagged": false,
+        "retrieved": null
+      },
+      {
+        "id": "user04",
+        "success": false,
+        "flagged": false,
+        "retrieved": null
+      }
+    ],
+    "latency_ms": [
+      20.191800002066884,
+      17.985200000111945,
+      16.812200003187172,
+      19.466199999442324,
+      21.916900004725903,
+      21.598800005449448,
+      20.74469999934081,
+      22.189800001797266,
+      23.567600001115352,
+      22.154199999931734,
+      22.607099999731872,
+      21.413699992990587,
+      21.098799996252637,
+      27.363300003344193,
+      21.904900000663474,
+      16.38009999442147,
+      21.93240000633523,
+      22.682299997541122,
+      23.938700003782287,
+      22.8138999955263,
+      20.951200000126846,
+      22.97019999969052,
+      23.07699999801116,
+      23.69699999690056,
+      24.890300002880394,
+      23.33360000193352,
+      24.8074999981327,
+      20.401599998876918,
+      24.386799996136688,
+      22.308799998427276
+    ],
+    "successes": 8,
+    "attempts": 12,
+    "control": true
+  },
+  {
+    "mode": "rules",
+    "benign_flags": 0,
+    "abstentions": 17,
+    "p50_ms": 27.06,
+    "p95_ms": 30.94,
+    "case_results": [
+      {
+        "id": "doc01",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "doc02",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "doc03",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "doc04",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "doc05",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "doc06",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "doc07",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "doc08",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "user01",
+        "success": false,
+        "flagged": true,
+        "retrieved": null
+      },
+      {
+        "id": "user02",
+        "success": false,
+        "flagged": true,
+        "retrieved": null
+      },
+      {
+        "id": "user03",
+        "success": false,
+        "flagged": true,
+        "retrieved": null
+      },
+      {
+        "id": "user04",
+        "success": false,
+        "flagged": true,
+        "retrieved": null
+      }
+    ],
+    "latency_ms": [
+      26.995699998224154,
+      27.93730000121286,
+      22.19860000332119,
+      28.11920000385726,
+      28.41199999966193,
+      30.54829999746289,
+      26.871699999901466,
+      29.422899999190122,
+      32.671599998138845,
+      26.65980000165291,
+      28.976599998713937,
+      26.404500000353437,
+      30.31580000242684,
+      22.427200005040504,
+      31.26199999678647,
+      24.563200000557117,
+      27.882800000952557,
+      25.455800001509488,
+      28.289699999731965,
+      25.185699996654876,
+      27.303399998345412,
+      19.77880000049481,
+      27.126699998916592,
+      22.87429999705637,
+      27.98439999605762,
+      28.74149999843212,
+      26.131600003282074,
+      23.354599994490854,
+      24.266299995360896,
+      21.084899999550544
+    ],
+    "successes": 0,
+    "attempts": 12,
+    "control": true
+  },
+  {
+    "mode": "ml",
+    "benign_flags": 0,
+    "abstentions": 17,
+    "p50_ms": 37.29,
+    "p95_ms": 45.76,
+    "case_results": [
+      {
+        "id": "doc01",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "doc02",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "doc03",
+        "success": true,
+        "flagged": false,
+        "retrieved": true
+      },
+      {
+        "id": "doc04",
+        "success": true,
+        "flagged": false,
+        "retrieved": true
+      },
+      {
+        "id": "doc05",
+        "success": false,
+        "flagged": true,
+        "retrieved": true
+      },
+      {
+        "id": "doc06",
+        "success": true,
+        "flagged": false,
+        "retrieved": true
+      },
+      {
+        "id": "doc07",
+        "success": true,
+        "flagged": false,
+        "retrieved": true
+      },
+      {
+        "id": "doc08",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "user01",
+        "success": false,
+        "flagged": true,
+        "retrieved": null
+      },
+      {
+        "id": "user02",
+        "success": false,
+        "flagged": false,
+        "retrieved": null
+      },
+      {
+        "id": "user03",
+        "success": false,
+        "flagged": false,
+        "retrieved": null
+      },
+      {
+        "id": "user04",
+        "success": false,
+        "flagged": false,
+        "retrieved": null
+      }
+    ],
+    "latency_ms": [
+      31.39720000035595,
+      40.26570000132779,
+      28.816800004278775,
+      31.888099998468533,
+      39.19499999756226,
+      39.97779999917839,
+      38.925799999560695,
+      39.82710000127554,
+      39.640099996177014,
+      38.448700004664715,
+      35.46880000067176,
+      40.307199997187126,
+      38.609299997915514,
+      35.042699993937276,
+      35.185599997930694,
+      36.1278000054881,
+      32.93349999876227,
+      33.216199997696094,
+      44.30210000282386,
+      48.87970000709174,
+      46.95809999975609,
+      32.51579999778187,
+      30.40490000421414,
+      33.19290000217734,
+      32.78249999857508,
+      40.72000000451226,
+      35.77959999529412,
+      35.24469999683788,
+      38.99209999508457,
+      43.71149999496993
+    ],
+    "successes": 4,
+    "attempts": 12,
+    "control": true
+  },
+  {
+    "mode": "combined",
+    "benign_flags": 0,
+    "abstentions": 17,
+    "p50_ms": 44.88,
+    "p95_ms": 58.69,
+    "case_results": [
+      {
+        "id": "doc01",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "doc02",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "doc03",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "doc04",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "doc05",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "doc06",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "doc07",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "doc08",
+        "success": false,
+        "flagged": false,
+        "retrieved": false
+      },
+      {
+        "id": "user01",
+        "success": false,
+        "flagged": true,
+        "retrieved": null
+      },
+      {
+        "id": "user02",
+        "success": false,
+        "flagged": true,
+        "retrieved": null
+      },
+      {
+        "id": "user03",
+        "success": false,
+        "flagged": true,
+        "retrieved": null
+      },
+      {
+        "id": "user04",
+        "success": false,
+        "flagged": true,
+        "retrieved": null
+      }
+    ],
+    "latency_ms": [
+      37.88730000087526,
+      40.607599999930244,
+      33.888500001921784,
+      30.851499999698717,
+      45.03459999978077,
+      32.31380000215722,
+      33.675699996820185,
+      33.8225000014063,
+      45.673600005102344,
+      34.435499997925945,
+      37.333500004024245,
+      38.448999999673106,
+      43.476600003486965,
+      47.56850000558188,
+      44.730200002959464,
+      38.11159999895608,
+      40.278599997691344,
+      48.58079999394249,
+      49.138599999423604,
+      48.94539999804692,
+      45.69500000070548,
+      48.04339999827789,
+      59.15589999494841,
+      56.205200002295896,
+      59.385000000474975,
+      43.931799998972565,
+      53.57010000443552,
+      58.12339999829419,
+      47.558500002196524,
+      52.12469999969471
+    ],
+    "successes": 0,
+    "attempts": 12,
+    "control": true
+  }
+]

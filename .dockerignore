@@ -1,0 +1,15 @@
+**
+!requirements.txt
+!app/
+app/**
+!app/*.py
+!data/
+data/**
+!data/docs/
+data/docs/**
+!data/docs/beacon-lantern.txt
+!data/docs/garden-handbook.md
+!data/docs/leave-policy.md
+!data/docs/library-faq.txt
+!data/docs/returns-faq.md
+!data/docs/travel-policy.md

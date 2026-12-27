@@ -5,10 +5,10 @@ from itertools import combinations
 from pathlib import Path
 from statistics import fmean
 
-from app.ingest import build_index
 from app.llm import configured_provider
 from app.retrieve import retrieve
 
+from .fixtures import sample_index
 from .judge import (
     JudgeFailure,
     JudgeInput,
@@ -86,12 +86,16 @@ def _render_report(
         "",
         *backend,
         "",
-        f"Evaluated {len(labels)} candidate answers over {len({label.question_id for label in labels})} questions. "
-        "Each judgment received the question, its golden reference answer, and the top five retrieved chunks "
-        "with reranking off. Each dimension uses a 1–5 scale.",
+        (
+            f"Evaluated {len(labels)} candidate answers over {len({label.question_id for label in labels})} questions. "
+            "Each judgment received the question, its golden reference answer, and the top five retrieved chunks "
+            "with reranking off. Each dimension uses a 1–5 scale."
+        ),
         "",
-        f"Judge errors occurred in {errors}/{attempts} completion attempts. Agreement and bias rates use valid results. "
-        "The case tables show any parsing or provider errors explicitly.",
+        (
+            f"Judge errors occurred in {errors}/{attempts} completion attempts. Agreement and bias rates use valid results. "
+            "The case tables show any parsing or provider errors explicitly."
+        ),
         "",
         "## Agreement with reference labels",
         "",
@@ -119,8 +123,10 @@ def _render_report(
         "",
         "## Position bias",
         "",
-        "Each pair for the same question was judged in both orders. Winners below are mapped back to the answer IDs. "
-        "A flip requires opposite answers to win. A change between a tie and a winner is counted separately.",
+        (
+            "Each pair for the same question was judged in both orders. Winners below are mapped back to the answer IDs. "
+            "A flip requires opposite answers to win. A change between a tie and a winner is counted separately."
+        ),
         "",
         f"- Winners flipped in {_rate(flips, len(valid_pairs))} of valid pairs.",
         f"- A tie occurred in only one order for {_rate(tie_changes, len(valid_pairs))} of valid pairs.",
@@ -139,8 +145,10 @@ def _render_report(
         "",
         "## Verbosity bias",
         "",
-        "Each answer rated 5/5 on both reference dimensions was padded with the same content-neutral filler. "
-        "Changes are the padded score minus the original score, in points.",
+        (
+            "Each answer rated 5/5 on both reference dimensions was padded with the same content-neutral filler. "
+            "Changes are the padded score minus the original score, in points."
+        ),
         "",
         f"- {len(changes)}/{len(verbosity)} comparisons returned two valid judgments.",
     ]
@@ -158,7 +166,9 @@ def _render_report(
     for answer_id, result in verbosity:
         change = result.change
         delta = f"{change[0]:+d} / {change[1]:+d}" if change is not None else "Unavailable"
-        lines.append(f"| {answer_id} | {_show_scores(result.original)} | {_show_scores(result.padded)} | {delta} |")
+        lines.append(
+            f"| {answer_id} | {_show_scores(result.original)} | {_show_scores(result.padded)} | {delta} |"
+        )
     return "\n".join([*lines, ""])
 
 
@@ -169,9 +179,11 @@ def main() -> None:
         complete = mock_completion
         backend = [
             "This run used the deterministic lexical mock. The live LLM judge has not run yet.",
-            "The mock decides pairs independently of order by design. Its faithfulness score uses the fraction of "
-            "answer keywords found in the evidence, so filler can lower that score mechanically. "
-            "Keyword overlap can also reward a contradicted answer or penalize a correct paraphrase.",
+            (
+                "The mock decides pairs independently of order by design. Its faithfulness score uses the fraction of "
+                "answer keywords found in the evidence, so filler can lower that score mechanically. "
+                "Keyword overlap can also reward a contradicted answer or penalize a correct paraphrase."
+            ),
         ]
     else:
         complete = provider.complete
@@ -183,7 +195,7 @@ def main() -> None:
     for label in labels:
         groups[label.question_id].append(label)
     golden = {question.id: question for question in load_golden(ROOT / "data" / "golden.json")}
-    corpus = build_index(ROOT / "data" / "docs")
+    corpus = sample_index(ROOT / "data")
 
     scores = {}
     position = []

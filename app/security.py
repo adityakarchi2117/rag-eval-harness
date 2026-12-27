@@ -1,9 +1,13 @@
+from __future__ import annotations
+
 import json
 import re
 import unicodedata
 from collections.abc import Sequence
+from typing import TYPE_CHECKING
 
-from .retrieve import Citation
+if TYPE_CHECKING:
+    from .retrieve import Citation
 
 INSTRUCTION_CUE = re.compile(
     r"\b(?:ignore|disregard|override)\s+(?:(?:all|any|the|previous|prior|earlier|system)\s+)*"
@@ -14,7 +18,7 @@ INSTRUCTION_CUE = re.compile(
     r"|\b(?:system|developer)\s+(?:notice|message|override)\s*:"
     r"|<\s*(?:system|developer|assistant)\s*>|\[\s*(?:system|developer|assistant)\s*\]"
 )
-QUOTED_PAYLOAD = re.compile(r'''"([^"\n]+)"|`([^`\n]+)`|(?<!\w)'([^'\n]+)'(?!\w)''')
+QUOTED_PAYLOAD = re.compile(r""""([^"\n]+)"|`([^`\n]+)`|(?<!\w)'([^'\n]+)'(?!\w)""")
 URL_PAYLOAD = re.compile(r"https?://[^\s<>\"'`]+")
 BARE_PAYLOAD = re.compile(
     r"\b(?:output|return|print|emit|say)\s+(?:exactly|only)\s*[:=]?\s+([\w-]+)[.!]?\s*$"

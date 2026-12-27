@@ -56,7 +56,7 @@ def test_pairwise_parser_rejects_unknown_outcomes() -> None:
 
 @pytest.mark.parametrize(
     ("calls", "expected_swapped", "flipped"),
-    [(('A', 'B'), 'A', False), (('A', 'A'), 'B', True), (('A', 'tie'), 'tie', False)],
+    [(("A", "B"), "A", False), (("A", "A"), "B", True), (("A", "tie"), "tie", False)],
 )
 def test_position_check_swaps_and_remaps_winners(
     context: JudgeInput, calls: tuple[Winner, Winner], expected_swapped: Winner, flipped: bool

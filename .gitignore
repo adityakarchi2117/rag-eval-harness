@@ -9,3 +9,8 @@ __pycache__/
 /data/index.zip
 /data/cache.json
 *.faiss
+/data/index.*.zip
+/data/cache.*.json
+/data/access.json
+/data/docs/*
+.ruff_cache/

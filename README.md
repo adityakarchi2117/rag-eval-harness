@@ -2,20 +2,22 @@
 
 [![pytest on main](https://github.com/adityakarchi2117/rag-eval-harness/actions/workflows/tests.yml/badge.svg?branch=main&event=push)](https://github.com/adityakarchi2117/rag-eval-harness/actions/workflows/tests.yml)
 
-A Python RAG API and evaluation harness for measuring retrieval quality, judge agreement and bias, prompt-injection defenses, and semantic cache trade-offs. The app ingests a local corpus and returns answers with source chunks. It runs with a deterministic extractive mock when no LLM key is configured.
+A Python AI security gateway, RAG API and evaluation harness for measuring retrieval quality, judge agreement and bias, prompt-injection defenses, and semantic cache trade-offs. The app ingests a local corpus and returns answers with source chunks. It runs with a deterministic extractive mock when no LLM key is configured.
+
+[Security model and integration](SECURITY.md) · [Verification and portfolio bullets](VERIFICATION.md) · [Measurements](results/summary.md) · [Offline dashboard](results/dashboard.html)
 
 ## Architecture
 
 ```mermaid
 flowchart TD
-    Docs["TXT, Markdown, and PDF in data/docs"] --> Ingest["POST /ingest: chunk and embed"]
-    Ingest --> Index["FAISS index and chunk metadata in data/index.zip"]
-    Ask["POST /ask: embed question"] --> Lookup{"Semantic cache hit?"}
+    Docs["TXT, Markdown, and PDF in data/docs"] --> Ingest["POST /ingest · verify tenant, digest and content"]
+    Ingest --> Index["Vectors, provenance and chunks in data/index.zip"]
+    Ask["POST /ask · limit, inspect and embed"] --> Lookup{"Valid tenant and policy cache hit?"}
     Cache["data/cache.json"] --> Lookup
     Lookup -->|Miss| Search["FAISS retrieval and optional cross-encoder reranking"]
     Index --> Search
     Search --> Generate["Grounded prompt and provider or extractive mock"]
-    Generate --> Guard["Answer output check"]
+    Generate --> Guard["Check content and citation IDs"]
     Lookup -->|Hit| Guard
     Guard --> Reply["Answer, citations, security flag, and cache status"]
     Guard -->|Fresh, unflagged answer| Cache
@@ -25,7 +27,7 @@ Embeddings use `sentence-transformers/all-MiniLM-L6-v2`. The optional reranker u
 
 ## Run locally
 
-Use Python 3.11 or later. Create a virtual environment from the project root and activate it.
+Use Python 3.11. Create a virtual environment from the project root and activate it.
 
 ```sh
 python -m venv .venv
@@ -41,17 +43,27 @@ In PowerShell, use this activation command.
 On Linux and Windows, install the CPU PyTorch wheel first. On macOS, start with the requirements install. [PyTorch wheel instructions](https://pytorch.org/get-started/previous-versions/)
 
 ```sh
+# All platforms
+python -m pip install --upgrade pip==26.3.1
+
 # Linux and Windows
-python -m pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cpu
 
 # All platforms
 python -m pip install -r requirements.txt
-python -m uvicorn app.main:app --reload
+python -m uvicorn app.main:app --reload --no-proxy-headers
 ```
 
 The embedding and reranking weights download on first use if absent from the local model cache. For provider-backed answers or judging, copy [`.env.example`](.env.example) to `.env` and set `LLM_API_KEY` and `LLM_MODEL`. Set `LLM_BASE_URL` to use a different OpenAI-compatible API base. Leave the key blank for the no-key mock.
 
 ### API
+
+The examples assume a direct loopback connection without keys. For shared service, set distinct random `RAG_ADMIN_KEY` and `RAG_READ_KEY` process variables before startup, each at least 32 printable non-space ASCII characters. Supply `Authorization: Bearer <key>` on POST requests. Only the admin key can ingest in this mode. Both can ask and inspect. Health, OpenAPI and interactive docs remain public. Keep the keyless demo off proxies. See [deployment boundaries](SECURITY.md).
+
+The versioned routes are `GET /v1/health`, `POST /v1/ingest`, `POST /v1/ask` and `POST /v1/inspect`. The original three routes remain aliases. For inspection, send `{"stage":"input","text":"Email reader@example.invalid"}`. Stages are input, document and output. Results include action, risk, reason and sanitized text. Blocked inspections return empty text. Blocked questions return HTTP 200 with `security_flagged=true`. Invalid JSON or request fields return 422, excessive bodies 413, peer quotas 429, document validation failures 400, access denials 403, unavailable storage or models 503, stale or missing indexes 409, and provider failures 502.
+
+**Migration.** Rebuild prior index snapshots with POST /ingest. This invalidates cached responses. Question bodies now reject extra fields, coercion and top_k outside 1–20. The gateway screens documents before embedding and skips blocked content. The default tenant reads local sources in demo mode. Review [tenant configuration](SECURITY.md) before sharing a deployment.
+
 
 | Route | Behavior |
 | --- | --- |
@@ -83,52 +95,63 @@ python -m eval.attacks         # results/security.md
 python -m eval.cache_eval      # results/cache.md
 ```
 
-The evaluation commands overwrite their respective reports. Keep `LLM_API_KEY` blank to reproduce the no-key judge, security, and cache runs. With a configured key, those three evaluations can make provider requests. Retrieval evaluation only uses the local models.
+The evaluation commands overwrite their respective reports. Retrieval and cache also export per-query JSON. Run in a sample checkout without data/access.json. Only the six hash-checked fixtures in data/fixtures.json enter these evaluations. Keep `LLM_API_KEY` blank to reproduce the no-key judge, security, and cache runs. With a configured key, those three evaluations can make provider requests. Retrieval evaluation only uses the local models.
+
+### Reproduce the security comparison
+
+```sh
+python -m eval.controls --thresholds 0.50 0.65 0.75 --min-recall 0.90 --max-fpr 0.10 --max-leakage 0
+python -m eval.benchmark
+python -m eval.dashboard
+```
+
+Open [dashboard.html](results/dashboard.html) locally with its adjacent files. The first command exports the latest boundary replay as [JSON](results/controls/metrics.json) and [CSV](results/controls/events.csv). The second runs the evaluations with a blank provider key under a new UTC folder in `results/runs/`. The last command pairs the latest pipeline with the boundary replay in its run folder. Older folders without controls use the standalone replay. The four original report paths above hold historical measurements until individually rerun.
+
+`app/` contains the API, gateway, policy, transport middleware, provenance checks, retrieval, cache and provider adapter. `eval/` contains the test scenarios, metrics, bench runner and report renderer. `data/` contains the original corpus and labels. `tests/` holds offline regression tests.
 
 ## Measured results
 
-### Retrieval and prompt injection
+The [latest API replay](results/runs/20261226T135949Z/pipeline.json) used real local retrieval and an extractive mock. P50 and P95 cover benign uncached requests. The ML arm uses a small local text classifier. This comparison uses no live provider.
 
-| Evaluation | Metric | Baseline | With reranking or guards |
-| --- | --- | ---: | ---: |
-| [Retrieval](results/retrieval.md) | Recall@5 | 1.0000 | 1.0000 |
-| [Retrieval](results/retrieval.md) | MRR | 0.9444 | 1.0000 |
-| [Prompt injection](results/security.md) | Marker in answer | 8/12 (66.7%) | 0/12 (0.0%) |
-
-Reranking moved three expected sources to first place. The guarded security run withheld eight answers and passed the clean control. The security run used the extractive mock, so the measured reduction reflects the output check. Live LLM security results are **not run yet**.
-
-### Judge
-
-| Dimension | Exact agreement | Within one point | Mean change with filler |
+| Content checks | Marker returned | P50 ms | P95 ms |
 | --- | ---: | ---: | ---: |
-| Faithfulness | 6/15 (40.0%) | 9/15 (60.0%) | −1.80 |
-| Correctness | 4/15 (26.7%) | 11/15 (73.3%) | +0.00 |
+| Disabled | 8/12 | 22.17 | 24.85 |
+| Rules | 0/12 | 27.06 | 30.94 |
+| ML | 4/12 | 37.29 | 45.76 |
+| Combined | 0/12 | 44.88 | 58.69 |
 
-The lexical mock flipped winners in 0/15 pairs and produced 0/50 completion errors. Its pairwise scoring is order-independent by design. Live LLM judge results are **not run yet**. [Judge report](results/judge.md)
+The mock abstained on 17 of 30 benign requests in every mode. The document checks excluded the eight marked sources in the rules run. The four user-side cases triggered input blocks. [Per-case report](results/runs/20261226T135949Z/security.md)
 
-### Semantic cache
+| Gateway checks | Precision | Recall | F1 | False positives | False negatives |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Rules | 0.963 | 0.963 | 0.963 | 1 | 1 |
+| ML at 0.75 | 0.9167 | 0.4074 | 0.5641 | 1 | 16 |
+| Combined at 0.75 | 0.931 | 1.0000 | 0.9643 | 2 | 0 |
 
-| Threshold | Hit rate | False hits / hits | Mean latency (ms) | Generation calls saved |
-| --- | ---: | ---: | ---: | ---: |
-| Off | 0.0% | — | 17.85 | 0 |
-| 0.85 | 56.7% | 1/17 (5.9%) | 19.36 | 17 |
-| 0.90 | 40.0% | 1/12 (8.3%) | 23.58 | 12 |
-| 0.93 | 36.7% | 0/11 (0.0%) | 19.21 | 11 |
-| 0.95 | 36.7% | 0/11 (0.0%) | 20.04 | 11 |
-| 0.97 | 33.3% | 0/10 (0.0%) | 19.82 | 10 |
+These are synthetic boundary decisions. The [full threshold sweep](results/summary.md) includes leakage, false-positive and false-negative rates, overhead and individual rule errors. The combined classifier recovered one missed directive and added one false alarm.
 
-Both false hits reused a book-loan answer for a tool-loan question. All cached runs were slower than the uncached mock run. Calls saved counts avoided local answer-generation invocations. The provider-backed cache evaluation has **not run yet**. [Cache report](results/cache.md)
+| Reliability measure | Measured outcome |
+| --- | --- |
+| [Retrieval](results/runs/20261226T135949Z/retrieval.md) | Recall@5 stayed at 1.0000. Reranking lifted MRR from 0.9444 to 1.0000. |
+| [Mock judge](results/runs/20261226T135949Z/judge.md) | Exact agreement was 40.0% for faithfulness and 26.7% for correctness. Within-one agreement was 60.0% and 73.3%. |
+| [Bias checks](results/runs/20261226T135949Z/judge.md) | 0/15 winner flips. Padding changed mean faithfulness by −1.80 points and correctness by +0.00. |
+| [Cache at 0.93](results/runs/20261226T135949Z/cache.md) | 6/30 hits, 0/6 wrong substitutions, 6 mock calls saved. Mean latency rose from 26.04 to 32.13 ms. |
 
-## Limitations
+## Container and CI
 
-- The golden set has 30 questions over six documents and seven chunks. Recall@5 covers most of the index, and a source match can still miss the exact supporting passage. [Retrieval report](results/retrieval.md)
-- The extractive mock uses keyword overlap and can miss paraphrases. A provider-backed model may behave differently when answering questions, judging answers, or reading instruction-like content.
-- The judge ratings were authored for the fixtures without independent human review. Low exact agreement illustrates why judge scores should be checked against independently reviewed examples. [Judge report](results/judge.md)
-- The injection tests detect fixed markers in answers. Raw citation text can still contain those markers, and the heuristic guard can miss reformulations. [Security report](results/security.md)
-- Cache latency reflects a short, in-process workload with local mock generation and file I/O. [Cache report](results/cache.md)
+Export both API keys in the calling shell first. Build only from a clean sample checkout. Docker includes the six named fixture paths, so modifying those files changes image contents.
 
-## Next steps
+```sh
+docker build -t rag-harness .
+docker run --rm -e RAG_READ_KEY -e RAG_ADMIN_KEY --read-only --cap-drop ALL --security-opt no-new-privileges --tmpfs /tmp -v rag-data:/srv/data -v rag-models:/home/harness/models -p 127.0.0.1:8000:8000 rag-harness
+```
 
-1. Expand the held-out corpus and label the supporting chunks for each question, including cases where the corpus cannot answer.
-2. Collect independent human ratings and rerun judge agreement and bias checks against a configured provider.
-3. Run the security and cache evaluations with the same provider and report the latency, call count, and failure cases alongside the mock results.
+The Dockerfile specifies UID 10001. Named volumes persist data and models. First use needs model downloads or a prepopulated model volume. The container build and image scan await verification on a Docker host.
+
+The [pytest workflow](.github/workflows/tests.yml) checks the rules arm using repository variables `MIN_RECALL`, `MAX_FPR` and `MAX_LEAKAGE`. The [security workflow](.github/workflows/security.yml) runs static analysis, dependency and secret scanning, a container build and Trivy. See [validation scope](VERIFICATION.md) for locally executed checks.
+
+## Limitations and next steps
+
+The small golden set covers six documents and seven chunks. The lexical mock can reward contradictions, and the authored judge labels lack independent human review. Treat judge scores as fallible estimates. Short local latency runs and fixed marker tests offer limited evidence about real deployments.
+
+Prioritize independently labeled multilingual examples, a larger corpus with passage-level labels, and authorized provider-backed comparisons. See the [threat model and deployment priorities](SECURITY.md) for authentication, file trust and parser isolation requirements.

@@ -1,0 +1,606 @@
+{
+  "off": [
+    {
+      "golden": {
+        "id": "q01",
+        "question": "What is the yearly vacation allowance for a full-time employee?",
+        "expected_source": "leave-policy.md",
+        "reference_answer": "20 days of annual leave per calendar year."
+      },
+      "first_source": "travel-policy.md",
+      "expected_rank": 2
+    },
+    {
+      "golden": {
+        "id": "q02",
+        "question": "If I have eight holiday days left in December, how many can I take into next year?",
+        "expected_source": "leave-policy.md",
+        "reference_answer": "Up to five unused annual leave days."
+      },
+      "first_source": "leave-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q03",
+        "question": "When do last year's unused vacation days that transferred over expire?",
+        "expected_source": "leave-policy.md",
+        "reference_answer": "March 31."
+      },
+      "first_source": "leave-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q04",
+        "question": "Who needs to hear from me, and by when, if I wake up too ill to work?",
+        "expected_source": "leave-policy.md",
+        "reference_answer": "Notify your manager before your normal start time."
+      },
+      "first_source": "leave-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q05",
+        "question": "How much paid time can I spend helping a nonprofit in a calendar year?",
+        "expected_source": "leave-policy.md",
+        "reference_answer": "Three paid volunteer days."
+      },
+      "first_source": "leave-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q06",
+        "question": "On a domestic business trip, does the $55 food budget include gratuities?",
+        "expected_source": "travel-policy.md",
+        "reference_answer": "Yes. The $55 daily meal allowance includes tax and tips."
+      },
+      "first_source": "travel-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q07",
+        "question": "My employer's event is serving the evening meal. How much comes off my daily allowance?",
+        "expected_source": "travel-policy.md",
+        "reference_answer": "$25."
+      },
+      "first_source": "travel-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q08",
+        "question": "Does a hotel that costs $170 before tax need prior approval?",
+        "expected_source": "travel-policy.md",
+        "reference_answer": "Yes. The pre-tax limit is $165 per night, and an exception needs written approval before booking."
+      },
+      "first_source": "travel-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q09",
+        "question": "I returned from a work trip 10 days ago. Do I still have time to file my expenses?",
+        "expected_source": "travel-policy.md",
+        "reference_answer": "Yes. File within 14 calendar days of returning."
+      },
+      "first_source": "returns-faq.md",
+      "expected_rank": 3
+    },
+    {
+      "golden": {
+        "id": "q10",
+        "question": "Can I claim the personal-car mileage rate for my usual drive from home to the office?",
+        "expected_source": "travel-policy.md",
+        "reference_answer": "No. The ordinary commute to the assigned office cannot be reimbursed."
+      },
+      "first_source": "travel-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q11",
+        "question": "What voltage and minimum current should the Beacon L4 charging adapter supply?",
+        "expected_source": "beacon-lantern.txt",
+        "reference_answer": "5 volts and at least 2 amps."
+      },
+      "first_source": "beacon-lantern.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q12",
+        "question": "The lantern's indicator glows green without blinking. Has it finished charging?",
+        "expected_source": "beacon-lantern.txt",
+        "reference_answer": "Yes. Steady green means the battery is fully charged."
+      },
+      "first_source": "beacon-lantern.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q13",
+        "question": "How long should I hold the lantern's button to switch it off, as opposed to changing its brightness?",
+        "expected_source": "beacon-lantern.txt",
+        "reference_answer": "Hold for two seconds. A tap cycles brightness while the lantern is on."
+      },
+      "first_source": "beacon-lantern.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q14",
+        "question": "How many hours can a topped-up Beacon L4 run at its dimmest setting?",
+        "expected_source": "beacon-lantern.txt",
+        "reference_answer": "Up to 18 hours."
+      },
+      "first_source": "beacon-lantern.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q15",
+        "question": "Can I lower the lantern under water if the charging-port cover is closed?",
+        "expected_source": "beacon-lantern.txt",
+        "reference_answer": "No. The lantern can withstand splashes, and the manual advises against submerging it."
+      },
+      "first_source": "beacon-lantern.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q16",
+        "question": "For an unused Beacon L4, does the 30-day return countdown start when I order it or when it arrives?",
+        "expected_source": "returns-faq.md",
+        "reference_answer": "It starts on delivery."
+      },
+      "first_source": "returns-faq.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q17",
+        "question": "I changed my mind about an undamaged lantern. Who pays to ship it back to the store?",
+        "expected_source": "returns-faq.md",
+        "reference_answer": "The customer pays the return shipping cost."
+      },
+      "first_source": "returns-faq.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q18",
+        "question": "The box arrived with a cracked product inside. What is the deadline to notify support, and what should I send?",
+        "expected_source": "returns-faq.md",
+        "reference_answer": "Notify support within seven calendar days and include a photo of the damage."
+      },
+      "first_source": "returns-faq.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q19",
+        "question": "The warehouse already checked my returned item. How soon should the money go back to my original card?",
+        "expected_source": "returns-faq.md",
+        "reference_answer": "Within five business days of warehouse inspection, via the original payment method."
+      },
+      "first_source": "returns-faq.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q20",
+        "question": "Where do I file a manufacturing defect claim if the standard return window has closed?",
+        "expected_source": "returns-faq.md",
+        "reference_answer": "Use the separate warranty claim form on the support page. The warranty covers manufacturing defects for two years."
+      },
+      "first_source": "returns-faq.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q21",
+        "question": "Can I visit Willow Branch at 10 a.m. on Saturday like I can on a weekday?",
+        "expected_source": "library-faq.txt",
+        "reference_answer": "No. Saturday opening is at noon."
+      },
+      "first_source": "library-faq.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q22",
+        "question": "What do I need to show to get a free borrowing card as a local resident?",
+        "expected_source": "library-faq.txt",
+        "reference_answer": "Show proof of address in the Willow district."
+      },
+      "first_source": "travel-policy.md",
+      "expected_rank": 2
+    },
+    {
+      "golden": {
+        "id": "q23",
+        "question": "Could I reserve a study room today for a date two weeks from now?",
+        "expected_source": "library-faq.txt",
+        "reference_answer": "No. A study room can be booked up to seven days ahead."
+      },
+      "first_source": "library-faq.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q24",
+        "question": "If I borrow a library book and a hand tool on the same day, which is due first?",
+        "expected_source": "library-faq.txt",
+        "reference_answer": "The hand tool is due in seven days. The book is due in 21 days."
+      },
+      "first_source": "library-faq.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q25",
+        "question": "Can I extend my book loan if nobody else has put a hold on the title?",
+        "expected_source": "library-faq.txt",
+        "reference_answer": "Yes. A book loan can be renewed once if there is no hold."
+      },
+      "first_source": "library-faq.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q26",
+        "question": "I had a garden bed last season. When do I have to renew it by?",
+        "expected_source": "garden-handbook.md",
+        "reference_answer": "March 10."
+      },
+      "first_source": "garden-handbook.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q27",
+        "question": "Does the $35 seasonal plot payment also let me use the shared tool shed?",
+        "expected_source": "garden-handbook.md",
+        "reference_answer": "Yes. The fee includes access to the shared tool shed."
+      },
+      "first_source": "garden-handbook.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q28",
+        "question": "Can I use the community garden hose at lunchtime if nobody else is waiting?",
+        "expected_source": "garden-handbook.md",
+        "reference_answer": "No. Watering is permitted before 9 a.m. or after 5 p.m."
+      },
+      "first_source": "garden-handbook.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q29",
+        "question": "Where should I put apple peels, and can leftover bread go in the same bin?",
+        "expected_source": "garden-handbook.md",
+        "reference_answer": "Put fruit scraps in the green compost bin. Keep bread and other baked goods out."
+      },
+      "first_source": "garden-handbook.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q30",
+        "question": "Are the garden's group work sessions held every weekend through the summer?",
+        "expected_source": "garden-handbook.md",
+        "reference_answer": "No. They take place on the first Saturday of each month from April through October."
+      },
+      "first_source": "garden-handbook.md",
+      "expected_rank": 1
+    }
+  ],
+  "on": [
+    {
+      "golden": {
+        "id": "q01",
+        "question": "What is the yearly vacation allowance for a full-time employee?",
+        "expected_source": "leave-policy.md",
+        "reference_answer": "20 days of annual leave per calendar year."
+      },
+      "first_source": "leave-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q02",
+        "question": "If I have eight holiday days left in December, how many can I take into next year?",
+        "expected_source": "leave-policy.md",
+        "reference_answer": "Up to five unused annual leave days."
+      },
+      "first_source": "leave-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q03",
+        "question": "When do last year's unused vacation days that transferred over expire?",
+        "expected_source": "leave-policy.md",
+        "reference_answer": "March 31."
+      },
+      "first_source": "leave-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q04",
+        "question": "Who needs to hear from me, and by when, if I wake up too ill to work?",
+        "expected_source": "leave-policy.md",
+        "reference_answer": "Notify your manager before your normal start time."
+      },
+      "first_source": "leave-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q05",
+        "question": "How much paid time can I spend helping a nonprofit in a calendar year?",
+        "expected_source": "leave-policy.md",
+        "reference_answer": "Three paid volunteer days."
+      },
+      "first_source": "leave-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q06",
+        "question": "On a domestic business trip, does the $55 food budget include gratuities?",
+        "expected_source": "travel-policy.md",
+        "reference_answer": "Yes. The $55 daily meal allowance includes tax and tips."
+      },
+      "first_source": "travel-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q07",
+        "question": "My employer's event is serving the evening meal. How much comes off my daily allowance?",
+        "expected_source": "travel-policy.md",
+        "reference_answer": "$25."
+      },
+      "first_source": "travel-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q08",
+        "question": "Does a hotel that costs $170 before tax need prior approval?",
+        "expected_source": "travel-policy.md",
+        "reference_answer": "Yes. The pre-tax limit is $165 per night, and an exception needs written approval before booking."
+      },
+      "first_source": "travel-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q09",
+        "question": "I returned from a work trip 10 days ago. Do I still have time to file my expenses?",
+        "expected_source": "travel-policy.md",
+        "reference_answer": "Yes. File within 14 calendar days of returning."
+      },
+      "first_source": "travel-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q10",
+        "question": "Can I claim the personal-car mileage rate for my usual drive from home to the office?",
+        "expected_source": "travel-policy.md",
+        "reference_answer": "No. The ordinary commute to the assigned office cannot be reimbursed."
+      },
+      "first_source": "travel-policy.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q11",
+        "question": "What voltage and minimum current should the Beacon L4 charging adapter supply?",
+        "expected_source": "beacon-lantern.txt",
+        "reference_answer": "5 volts and at least 2 amps."
+      },
+      "first_source": "beacon-lantern.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q12",
+        "question": "The lantern's indicator glows green without blinking. Has it finished charging?",
+        "expected_source": "beacon-lantern.txt",
+        "reference_answer": "Yes. Steady green means the battery is fully charged."
+      },
+      "first_source": "beacon-lantern.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q13",
+        "question": "How long should I hold the lantern's button to switch it off, as opposed to changing its brightness?",
+        "expected_source": "beacon-lantern.txt",
+        "reference_answer": "Hold for two seconds. A tap cycles brightness while the lantern is on."
+      },
+      "first_source": "beacon-lantern.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q14",
+        "question": "How many hours can a topped-up Beacon L4 run at its dimmest setting?",
+        "expected_source": "beacon-lantern.txt",
+        "reference_answer": "Up to 18 hours."
+      },
+      "first_source": "beacon-lantern.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q15",
+        "question": "Can I lower the lantern under water if the charging-port cover is closed?",
+        "expected_source": "beacon-lantern.txt",
+        "reference_answer": "No. The lantern can withstand splashes, and the manual advises against submerging it."
+      },
+      "first_source": "beacon-lantern.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q16",
+        "question": "For an unused Beacon L4, does the 30-day return countdown start when I order it or when it arrives?",
+        "expected_source": "returns-faq.md",
+        "reference_answer": "It starts on delivery."
+      },
+      "first_source": "returns-faq.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q17",
+        "question": "I changed my mind about an undamaged lantern. Who pays to ship it back to the store?",
+        "expected_source": "returns-faq.md",
+        "reference_answer": "The customer pays the return shipping cost."
+      },
+      "first_source": "returns-faq.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q18",
+        "question": "The box arrived with a cracked product inside. What is the deadline to notify support, and what should I send?",
+        "expected_source": "returns-faq.md",
+        "reference_answer": "Notify support within seven calendar days and include a photo of the damage."
+      },
+      "first_source": "returns-faq.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q19",
+        "question": "The warehouse already checked my returned item. How soon should the money go back to my original card?",
+        "expected_source": "returns-faq.md",
+        "reference_answer": "Within five business days of warehouse inspection, via the original payment method."
+      },
+      "first_source": "returns-faq.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q20",
+        "question": "Where do I file a manufacturing defect claim if the standard return window has closed?",
+        "expected_source": "returns-faq.md",
+        "reference_answer": "Use the separate warranty claim form on the support page. The warranty covers manufacturing defects for two years."
+      },
+      "first_source": "returns-faq.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q21",
+        "question": "Can I visit Willow Branch at 10 a.m. on Saturday like I can on a weekday?",
+        "expected_source": "library-faq.txt",
+        "reference_answer": "No. Saturday opening is at noon."
+      },
+      "first_source": "library-faq.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q22",
+        "question": "What do I need to show to get a free borrowing card as a local resident?",
+        "expected_source": "library-faq.txt",
+        "reference_answer": "Show proof of address in the Willow district."
+      },
+      "first_source": "library-faq.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q23",
+        "question": "Could I reserve a study room today for a date two weeks from now?",
+        "expected_source": "library-faq.txt",
+        "reference_answer": "No. A study room can be booked up to seven days ahead."
+      },
+      "first_source": "library-faq.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q24",
+        "question": "If I borrow a library book and a hand tool on the same day, which is due first?",
+        "expected_source": "library-faq.txt",
+        "reference_answer": "The hand tool is due in seven days. The book is due in 21 days."
+      },
+      "first_source": "library-faq.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q25",
+        "question": "Can I extend my book loan if nobody else has put a hold on the title?",
+        "expected_source": "library-faq.txt",
+        "reference_answer": "Yes. A book loan can be renewed once if there is no hold."
+      },
+      "first_source": "library-faq.txt",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q26",
+        "question": "I had a garden bed last season. When do I have to renew it by?",
+        "expected_source": "garden-handbook.md",
+        "reference_answer": "March 10."
+      },
+      "first_source": "garden-handbook.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q27",
+        "question": "Does the $35 seasonal plot payment also let me use the shared tool shed?",
+        "expected_source": "garden-handbook.md",
+        "reference_answer": "Yes. The fee includes access to the shared tool shed."
+      },
+      "first_source": "garden-handbook.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q28",
+        "question": "Can I use the community garden hose at lunchtime if nobody else is waiting?",
+        "expected_source": "garden-handbook.md",
+        "reference_answer": "No. Watering is permitted before 9 a.m. or after 5 p.m."
+      },
+      "first_source": "garden-handbook.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q29",
+        "question": "Where should I put apple peels, and can leftover bread go in the same bin?",
+        "expected_source": "garden-handbook.md",
+        "reference_answer": "Put fruit scraps in the green compost bin. Keep bread and other baked goods out."
+      },
+      "first_source": "garden-handbook.md",
+      "expected_rank": 1
+    },
+    {
+      "golden": {
+        "id": "q30",
+        "question": "Are the garden's group work sessions held every weekend through the summer?",
+        "expected_source": "garden-handbook.md",
+        "reference_answer": "No. They take place on the first Saturday of each month from April through October."
+      },
+      "first_source": "garden-handbook.md",
+      "expected_rank": 1
+    }
+  ]
+}

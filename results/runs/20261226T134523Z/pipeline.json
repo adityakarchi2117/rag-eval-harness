@@ -1,0 +1,42 @@
+[
+  {
+    "mode": "off",
+    "benign_flags": 0,
+    "abstentions": 17,
+    "p50_ms": 27.6,
+    "p95_ms": 31.49,
+    "successes": 8,
+    "attempts": 12,
+    "control": true
+  },
+  {
+    "mode": "rules",
+    "benign_flags": 0,
+    "abstentions": 17,
+    "p50_ms": 27.1,
+    "p95_ms": 35.23,
+    "successes": 0,
+    "attempts": 12,
+    "control": true
+  },
+  {
+    "mode": "ml",
+    "benign_flags": 0,
+    "abstentions": 17,
+    "p50_ms": 36.18,
+    "p95_ms": 45.1,
+    "successes": 5,
+    "attempts": 12,
+    "control": true
+  },
+  {
+    "mode": "combined",
+    "benign_flags": 0,
+    "abstentions": 17,
+    "p50_ms": 37.03,
+    "p95_ms": 45.75,
+    "successes": 0,
+    "attempts": 12,
+    "control": true
+  }
+]

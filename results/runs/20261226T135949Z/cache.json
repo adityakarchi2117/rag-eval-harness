@@ -1,0 +1,1962 @@
+[
+  {
+    "threshold": null,
+    "requests": [
+      {
+        "query": {
+          "id": "q01",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 41.09939999761991
+      },
+      {
+        "query": {
+          "id": "q02",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 28.36570000363281
+      },
+      {
+        "query": {
+          "id": "q03",
+          "intent": "lantern-runtime",
+          "question": "How long does the Beacon L4 battery last on low brightness?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 26.919700001599267
+      },
+      {
+        "query": {
+          "id": "q04",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 28.693799999018665
+      },
+      {
+        "query": {
+          "id": "q05",
+          "intent": "unused-return",
+          "question": "What is the deadline to request a return for an unused Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 32.155900000361726
+      },
+      {
+        "query": {
+          "id": "q06",
+          "intent": "delivery-damage",
+          "question": "What is the deadline to report damage for a Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 22.7796999970451
+      },
+      {
+        "query": {
+          "id": "q07",
+          "intent": "book-loan",
+          "question": "How many days can I borrow a book from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 25.23040000232868
+      },
+      {
+        "query": {
+          "id": "q08",
+          "intent": "tool-loan",
+          "question": "How many days can I borrow a tool from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 26.837799996428657
+      },
+      {
+        "query": {
+          "id": "q09",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 32.01479999552248
+      },
+      {
+        "query": {
+          "id": "q10",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 20.472699994570576
+      },
+      {
+        "query": {
+          "id": "q11",
+          "intent": "annual-leave",
+          "question": "How many days of annual vacation do employees receive each year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 30.285200002253987
+      },
+      {
+        "query": {
+          "id": "q12",
+          "intent": "volunteer-leave",
+          "question": "How many paid days off can employees use to volunteer each calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 29.103399996529333
+      },
+      {
+        "query": {
+          "id": "q13",
+          "intent": "lantern-runtime",
+          "question": "How many hours will a charged Beacon L4 last on its dimmest setting?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.267900000268128
+      },
+      {
+        "query": {
+          "id": "q14",
+          "intent": "lantern-charge",
+          "question": "How long does it take to charge an empty Beacon L4 battery?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 26.033000001916662
+      },
+      {
+        "query": {
+          "id": "q15",
+          "intent": "unused-return",
+          "question": "How long after delivery can I return an unused purchase to the Beacon store?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 22.161699998832773
+      },
+      {
+        "query": {
+          "id": "q16",
+          "intent": "delivery-damage",
+          "question": "How long do I have to report a damaged Beacon store delivery?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 23.419400000420865
+      },
+      {
+        "query": {
+          "id": "q17",
+          "intent": "book-loan",
+          "question": "How many days is a book loan at Willow Branch Library?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 20.074899999599438
+      },
+      {
+        "query": {
+          "id": "q18",
+          "intent": "tool-loan",
+          "question": "How many days is a tool loan at Willow Branch Library?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 20.89479999995092
+      },
+      {
+        "query": {
+          "id": "q19",
+          "intent": "hotel-cap",
+          "question": "What is the nightly hotel reimbursement limit, excluding taxes?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 25.896200000715908
+      },
+      {
+        "query": {
+          "id": "q20",
+          "intent": "garden-compost",
+          "question": "Where should I put vegetable and fruit scraps at the community garden?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 26.781400003528688
+      },
+      {
+        "query": {
+          "id": "q21",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.113400002534036
+      },
+      {
+        "query": {
+          "id": "q22",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 19.914099997549783
+      },
+      {
+        "query": {
+          "id": "q23",
+          "intent": "lantern-runtime",
+          "question": "How long does the Beacon L4 battery last on low brightness?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 23.571600002469495
+      },
+      {
+        "query": {
+          "id": "q24",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 21.39230000466341
+      },
+      {
+        "query": {
+          "id": "q25",
+          "intent": "unused-return",
+          "question": "What is the deadline to request a return for an unused Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.706799995328765
+      },
+      {
+        "query": {
+          "id": "q26",
+          "intent": "delivery-damage",
+          "question": "What is the deadline to report damage for a Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 27.841400005854666
+      },
+      {
+        "query": {
+          "id": "q27",
+          "intent": "book-loan",
+          "question": "How many days can I borrow a book from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 25.284900002588984
+      },
+      {
+        "query": {
+          "id": "q28",
+          "intent": "tool-loan",
+          "question": "How many days can I borrow a tool from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 27.2938999987673
+      },
+      {
+        "query": {
+          "id": "q29",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 31.23240000422811
+      },
+      {
+        "query": {
+          "id": "q30",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 22.38569999462925
+      }
+    ],
+    "generation_calls": 30
+  },
+  {
+    "threshold": 0.85,
+    "requests": [
+      {
+        "query": {
+          "id": "q01",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 35.01649999816436
+      },
+      {
+        "query": {
+          "id": "q02",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.95910000288859
+      },
+      {
+        "query": {
+          "id": "q03",
+          "intent": "lantern-runtime",
+          "question": "How long does the Beacon L4 battery last on low brightness?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.35439999680966
+      },
+      {
+        "query": {
+          "id": "q04",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 22.48680000047898
+      },
+      {
+        "query": {
+          "id": "q05",
+          "intent": "unused-return",
+          "question": "What is the deadline to request a return for an unused Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 26.130999998713378
+      },
+      {
+        "query": {
+          "id": "q06",
+          "intent": "delivery-damage",
+          "question": "What is the deadline to report damage for a Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 23.230499995406717
+      },
+      {
+        "query": {
+          "id": "q07",
+          "intent": "book-loan",
+          "question": "How many days can I borrow a book from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.285699997562915
+      },
+      {
+        "query": {
+          "id": "q08",
+          "intent": "tool-loan",
+          "question": "How many days can I borrow a tool from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 26.43240000179503
+      },
+      {
+        "query": {
+          "id": "q09",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 31.439300000783987
+      },
+      {
+        "query": {
+          "id": "q10",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.59929999895394
+      },
+      {
+        "query": {
+          "id": "q11",
+          "intent": "annual-leave",
+          "question": "How many days of annual vacation do employees receive each year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 30.126899997412693
+      },
+      {
+        "query": {
+          "id": "q12",
+          "intent": "volunteer-leave",
+          "question": "How many paid days off can employees use to volunteer each calendar year?"
+        },
+        "matched_query": {
+          "id": "q02",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "similarity": 0.8659512311101609,
+        "latency_ms": 27.548600002774037
+      },
+      {
+        "query": {
+          "id": "q13",
+          "intent": "lantern-runtime",
+          "question": "How many hours will a charged Beacon L4 last on its dimmest setting?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 29.595400003017858
+      },
+      {
+        "query": {
+          "id": "q14",
+          "intent": "lantern-charge",
+          "question": "How long does it take to charge an empty Beacon L4 battery?"
+        },
+        "matched_query": {
+          "id": "q04",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "similarity": 0.9623401832472849,
+        "latency_ms": 21.933199997874908
+      },
+      {
+        "query": {
+          "id": "q15",
+          "intent": "unused-return",
+          "question": "How long after delivery can I return an unused purchase to the Beacon store?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 31.668199997511692
+      },
+      {
+        "query": {
+          "id": "q16",
+          "intent": "delivery-damage",
+          "question": "How long do I have to report a damaged Beacon store delivery?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 22.1361000003526
+      },
+      {
+        "query": {
+          "id": "q17",
+          "intent": "book-loan",
+          "question": "How many days is a book loan at Willow Branch Library?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 29.227600003650878
+      },
+      {
+        "query": {
+          "id": "q18",
+          "intent": "tool-loan",
+          "question": "How many days is a tool loan at Willow Branch Library?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.069400002190378
+      },
+      {
+        "query": {
+          "id": "q19",
+          "intent": "hotel-cap",
+          "question": "What is the nightly hotel reimbursement limit, excluding taxes?"
+        },
+        "matched_query": {
+          "id": "q09",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "similarity": 0.8740627905182556,
+        "latency_ms": 23.954799995408393
+      },
+      {
+        "query": {
+          "id": "q20",
+          "intent": "garden-compost",
+          "question": "Where should I put vegetable and fruit scraps at the community garden?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 28.50399999442743
+      },
+      {
+        "query": {
+          "id": "q21",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "matched_query": {
+          "id": "q01",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 23.297899999306537
+      },
+      {
+        "query": {
+          "id": "q22",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "matched_query": {
+          "id": "q02",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 23.85169999615755
+      },
+      {
+        "query": {
+          "id": "q23",
+          "intent": "lantern-runtime",
+          "question": "How long does the Beacon L4 battery last on low brightness?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 22.604199999477714
+      },
+      {
+        "query": {
+          "id": "q24",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "matched_query": {
+          "id": "q04",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 21.023200002673548
+      },
+      {
+        "query": {
+          "id": "q25",
+          "intent": "unused-return",
+          "question": "What is the deadline to request a return for an unused Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 26.144100003875792
+      },
+      {
+        "query": {
+          "id": "q26",
+          "intent": "delivery-damage",
+          "question": "What is the deadline to report damage for a Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 27.636799997708295
+      },
+      {
+        "query": {
+          "id": "q27",
+          "intent": "book-loan",
+          "question": "How many days can I borrow a book from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.333900000783615
+      },
+      {
+        "query": {
+          "id": "q28",
+          "intent": "tool-loan",
+          "question": "How many days can I borrow a tool from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 30.958299998019356
+      },
+      {
+        "query": {
+          "id": "q29",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "matched_query": {
+          "id": "q09",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 22.325599995383527
+      },
+      {
+        "query": {
+          "id": "q30",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "matched_query": {
+          "id": "q10",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 18.876399997679982
+      }
+    ],
+    "generation_calls": 22
+  },
+  {
+    "threshold": 0.9,
+    "requests": [
+      {
+        "query": {
+          "id": "q01",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 33.079600005294196
+      },
+      {
+        "query": {
+          "id": "q02",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.982300004921854
+      },
+      {
+        "query": {
+          "id": "q03",
+          "intent": "lantern-runtime",
+          "question": "How long does the Beacon L4 battery last on low brightness?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 21.179799994570203
+      },
+      {
+        "query": {
+          "id": "q04",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.558400000387337
+      },
+      {
+        "query": {
+          "id": "q05",
+          "intent": "unused-return",
+          "question": "What is the deadline to request a return for an unused Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 25.50860000337707
+      },
+      {
+        "query": {
+          "id": "q06",
+          "intent": "delivery-damage",
+          "question": "What is the deadline to report damage for a Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 23.165599995991215
+      },
+      {
+        "query": {
+          "id": "q07",
+          "intent": "book-loan",
+          "question": "How many days can I borrow a book from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 23.852400001487695
+      },
+      {
+        "query": {
+          "id": "q08",
+          "intent": "tool-loan",
+          "question": "How many days can I borrow a tool from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 29.356500002904795
+      },
+      {
+        "query": {
+          "id": "q09",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 26.44229999714298
+      },
+      {
+        "query": {
+          "id": "q10",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 32.36339999421034
+      },
+      {
+        "query": {
+          "id": "q11",
+          "intent": "annual-leave",
+          "question": "How many days of annual vacation do employees receive each year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 25.349999996251427
+      },
+      {
+        "query": {
+          "id": "q12",
+          "intent": "volunteer-leave",
+          "question": "How many paid days off can employees use to volunteer each calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 28.268499998375773
+      },
+      {
+        "query": {
+          "id": "q13",
+          "intent": "lantern-runtime",
+          "question": "How many hours will a charged Beacon L4 last on its dimmest setting?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 30.864000000292435
+      },
+      {
+        "query": {
+          "id": "q14",
+          "intent": "lantern-charge",
+          "question": "How long does it take to charge an empty Beacon L4 battery?"
+        },
+        "matched_query": {
+          "id": "q04",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "similarity": 0.9623401832472849,
+        "latency_ms": 21.727899998950306
+      },
+      {
+        "query": {
+          "id": "q15",
+          "intent": "unused-return",
+          "question": "How long after delivery can I return an unused purchase to the Beacon store?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.327499995706603
+      },
+      {
+        "query": {
+          "id": "q16",
+          "intent": "delivery-damage",
+          "question": "How long do I have to report a damaged Beacon store delivery?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 20.98419999674661
+      },
+      {
+        "query": {
+          "id": "q17",
+          "intent": "book-loan",
+          "question": "How many days is a book loan at Willow Branch Library?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 20.88450000155717
+      },
+      {
+        "query": {
+          "id": "q18",
+          "intent": "tool-loan",
+          "question": "How many days is a tool loan at Willow Branch Library?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 22.732799996447284
+      },
+      {
+        "query": {
+          "id": "q19",
+          "intent": "hotel-cap",
+          "question": "What is the nightly hotel reimbursement limit, excluding taxes?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 25.78709999943385
+      },
+      {
+        "query": {
+          "id": "q20",
+          "intent": "garden-compost",
+          "question": "Where should I put vegetable and fruit scraps at the community garden?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 27.63070000219159
+      },
+      {
+        "query": {
+          "id": "q21",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "matched_query": {
+          "id": "q01",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 24.611799999547657
+      },
+      {
+        "query": {
+          "id": "q22",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "matched_query": {
+          "id": "q02",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 28.40009999636095
+      },
+      {
+        "query": {
+          "id": "q23",
+          "intent": "lantern-runtime",
+          "question": "How long does the Beacon L4 battery last on low brightness?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 30.24559999903431
+      },
+      {
+        "query": {
+          "id": "q24",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "matched_query": {
+          "id": "q04",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 31.29350000381237
+      },
+      {
+        "query": {
+          "id": "q25",
+          "intent": "unused-return",
+          "question": "What is the deadline to request a return for an unused Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 45.92869999760296
+      },
+      {
+        "query": {
+          "id": "q26",
+          "intent": "delivery-damage",
+          "question": "What is the deadline to report damage for a Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 39.54810000141151
+      },
+      {
+        "query": {
+          "id": "q27",
+          "intent": "book-loan",
+          "question": "How many days can I borrow a book from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 41.123099996184465
+      },
+      {
+        "query": {
+          "id": "q28",
+          "intent": "tool-loan",
+          "question": "How many days can I borrow a tool from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 41.53940000105649
+      },
+      {
+        "query": {
+          "id": "q29",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "matched_query": {
+          "id": "q09",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 37.70020000229124
+      },
+      {
+        "query": {
+          "id": "q30",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "matched_query": {
+          "id": "q10",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 31.161600003542844
+      }
+    ],
+    "generation_calls": 24
+  },
+  {
+    "threshold": 0.93,
+    "requests": [
+      {
+        "query": {
+          "id": "q01",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 49.262100001215
+      },
+      {
+        "query": {
+          "id": "q02",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 34.11929999856511
+      },
+      {
+        "query": {
+          "id": "q03",
+          "intent": "lantern-runtime",
+          "question": "How long does the Beacon L4 battery last on low brightness?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 32.96520000003511
+      },
+      {
+        "query": {
+          "id": "q04",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 40.50309999729507
+      },
+      {
+        "query": {
+          "id": "q05",
+          "intent": "unused-return",
+          "question": "What is the deadline to request a return for an unused Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 38.064200001826975
+      },
+      {
+        "query": {
+          "id": "q06",
+          "intent": "delivery-damage",
+          "question": "What is the deadline to report damage for a Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 37.607199999911245
+      },
+      {
+        "query": {
+          "id": "q07",
+          "intent": "book-loan",
+          "question": "How many days can I borrow a book from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 44.22279999562306
+      },
+      {
+        "query": {
+          "id": "q08",
+          "intent": "tool-loan",
+          "question": "How many days can I borrow a tool from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 36.891599993396085
+      },
+      {
+        "query": {
+          "id": "q09",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 37.25239999766927
+      },
+      {
+        "query": {
+          "id": "q10",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 40.22179999446962
+      },
+      {
+        "query": {
+          "id": "q11",
+          "intent": "annual-leave",
+          "question": "How many days of annual vacation do employees receive each year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 39.66750000108732
+      },
+      {
+        "query": {
+          "id": "q12",
+          "intent": "volunteer-leave",
+          "question": "How many paid days off can employees use to volunteer each calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 32.64369999669725
+      },
+      {
+        "query": {
+          "id": "q13",
+          "intent": "lantern-runtime",
+          "question": "How many hours will a charged Beacon L4 last on its dimmest setting?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 32.836499995028134
+      },
+      {
+        "query": {
+          "id": "q14",
+          "intent": "lantern-charge",
+          "question": "How long does it take to charge an empty Beacon L4 battery?"
+        },
+        "matched_query": {
+          "id": "q04",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "similarity": 0.9623401832472849,
+        "latency_ms": 26.418900000862777
+      },
+      {
+        "query": {
+          "id": "q15",
+          "intent": "unused-return",
+          "question": "How long after delivery can I return an unused purchase to the Beacon store?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 26.099599999724887
+      },
+      {
+        "query": {
+          "id": "q16",
+          "intent": "delivery-damage",
+          "question": "How long do I have to report a damaged Beacon store delivery?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 27.298300003167242
+      },
+      {
+        "query": {
+          "id": "q17",
+          "intent": "book-loan",
+          "question": "How many days is a book loan at Willow Branch Library?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 30.099199997493997
+      },
+      {
+        "query": {
+          "id": "q18",
+          "intent": "tool-loan",
+          "question": "How many days is a tool loan at Willow Branch Library?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 23.28059999854304
+      },
+      {
+        "query": {
+          "id": "q19",
+          "intent": "hotel-cap",
+          "question": "What is the nightly hotel reimbursement limit, excluding taxes?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 36.913199997798074
+      },
+      {
+        "query": {
+          "id": "q20",
+          "intent": "garden-compost",
+          "question": "Where should I put vegetable and fruit scraps at the community garden?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 33.627699995122384
+      },
+      {
+        "query": {
+          "id": "q21",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "matched_query": {
+          "id": "q01",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 22.199900005944073
+      },
+      {
+        "query": {
+          "id": "q22",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "matched_query": {
+          "id": "q02",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 23.15420000377344
+      },
+      {
+        "query": {
+          "id": "q23",
+          "intent": "lantern-runtime",
+          "question": "How long does the Beacon L4 battery last on low brightness?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 23.503600001276936
+      },
+      {
+        "query": {
+          "id": "q24",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "matched_query": {
+          "id": "q04",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 30.229500000132248
+      },
+      {
+        "query": {
+          "id": "q25",
+          "intent": "unused-return",
+          "question": "What is the deadline to request a return for an unused Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 31.907099997624755
+      },
+      {
+        "query": {
+          "id": "q26",
+          "intent": "delivery-damage",
+          "question": "What is the deadline to report damage for a Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 21.7147000003024
+      },
+      {
+        "query": {
+          "id": "q27",
+          "intent": "book-loan",
+          "question": "How many days can I borrow a book from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 34.38559999631252
+      },
+      {
+        "query": {
+          "id": "q28",
+          "intent": "tool-loan",
+          "question": "How many days can I borrow a tool from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 29.571300001407508
+      },
+      {
+        "query": {
+          "id": "q29",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "matched_query": {
+          "id": "q09",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 25.732699999934994
+      },
+      {
+        "query": {
+          "id": "q30",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "matched_query": {
+          "id": "q10",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 21.507000004930887
+      }
+    ],
+    "generation_calls": 24
+  },
+  {
+    "threshold": 0.95,
+    "requests": [
+      {
+        "query": {
+          "id": "q01",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 38.68020000663819
+      },
+      {
+        "query": {
+          "id": "q02",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 31.01539999624947
+      },
+      {
+        "query": {
+          "id": "q03",
+          "intent": "lantern-runtime",
+          "question": "How long does the Beacon L4 battery last on low brightness?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 29.820899995684158
+      },
+      {
+        "query": {
+          "id": "q04",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 25.077300000702962
+      },
+      {
+        "query": {
+          "id": "q05",
+          "intent": "unused-return",
+          "question": "What is the deadline to request a return for an unused Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.75330000015674
+      },
+      {
+        "query": {
+          "id": "q06",
+          "intent": "delivery-damage",
+          "question": "What is the deadline to report damage for a Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 21.720100005040877
+      },
+      {
+        "query": {
+          "id": "q07",
+          "intent": "book-loan",
+          "question": "How many days can I borrow a book from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 25.07970000442583
+      },
+      {
+        "query": {
+          "id": "q08",
+          "intent": "tool-loan",
+          "question": "How many days can I borrow a tool from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 29.731599999649916
+      },
+      {
+        "query": {
+          "id": "q09",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 25.800200004596263
+      },
+      {
+        "query": {
+          "id": "q10",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 25.464000005740672
+      },
+      {
+        "query": {
+          "id": "q11",
+          "intent": "annual-leave",
+          "question": "How many days of annual vacation do employees receive each year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 25.115199998253956
+      },
+      {
+        "query": {
+          "id": "q12",
+          "intent": "volunteer-leave",
+          "question": "How many paid days off can employees use to volunteer each calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 33.34869999525836
+      },
+      {
+        "query": {
+          "id": "q13",
+          "intent": "lantern-runtime",
+          "question": "How many hours will a charged Beacon L4 last on its dimmest setting?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 33.50809999392368
+      },
+      {
+        "query": {
+          "id": "q14",
+          "intent": "lantern-charge",
+          "question": "How long does it take to charge an empty Beacon L4 battery?"
+        },
+        "matched_query": {
+          "id": "q04",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "similarity": 0.9623401832472849,
+        "latency_ms": 28.295299998717383
+      },
+      {
+        "query": {
+          "id": "q15",
+          "intent": "unused-return",
+          "question": "How long after delivery can I return an unused purchase to the Beacon store?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 27.60860000125831
+      },
+      {
+        "query": {
+          "id": "q16",
+          "intent": "delivery-damage",
+          "question": "How long do I have to report a damaged Beacon store delivery?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 22.08039999823086
+      },
+      {
+        "query": {
+          "id": "q17",
+          "intent": "book-loan",
+          "question": "How many days is a book loan at Willow Branch Library?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 25.11370000138413
+      },
+      {
+        "query": {
+          "id": "q18",
+          "intent": "tool-loan",
+          "question": "How many days is a tool loan at Willow Branch Library?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 23.3522000053199
+      },
+      {
+        "query": {
+          "id": "q19",
+          "intent": "hotel-cap",
+          "question": "What is the nightly hotel reimbursement limit, excluding taxes?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.11980000033509
+      },
+      {
+        "query": {
+          "id": "q20",
+          "intent": "garden-compost",
+          "question": "Where should I put vegetable and fruit scraps at the community garden?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 27.93020000535762
+      },
+      {
+        "query": {
+          "id": "q21",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "matched_query": {
+          "id": "q01",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 27.25250000366941
+      },
+      {
+        "query": {
+          "id": "q22",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "matched_query": {
+          "id": "q02",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 19.991199995274656
+      },
+      {
+        "query": {
+          "id": "q23",
+          "intent": "lantern-runtime",
+          "question": "How long does the Beacon L4 battery last on low brightness?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 22.356800000125077
+      },
+      {
+        "query": {
+          "id": "q24",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "matched_query": {
+          "id": "q04",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 22.11379999789642
+      },
+      {
+        "query": {
+          "id": "q25",
+          "intent": "unused-return",
+          "question": "What is the deadline to request a return for an unused Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 27.6402000017697
+      },
+      {
+        "query": {
+          "id": "q26",
+          "intent": "delivery-damage",
+          "question": "What is the deadline to report damage for a Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 26.153499995416496
+      },
+      {
+        "query": {
+          "id": "q27",
+          "intent": "book-loan",
+          "question": "How many days can I borrow a book from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 26.607699997839518
+      },
+      {
+        "query": {
+          "id": "q28",
+          "intent": "tool-loan",
+          "question": "How many days can I borrow a tool from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 26.315399998566136
+      },
+      {
+        "query": {
+          "id": "q29",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "matched_query": {
+          "id": "q09",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 23.825800002668984
+      },
+      {
+        "query": {
+          "id": "q30",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "matched_query": {
+          "id": "q10",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 19.628099995316006
+      }
+    ],
+    "generation_calls": 24
+  },
+  {
+    "threshold": 0.97,
+    "requests": [
+      {
+        "query": {
+          "id": "q01",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 37.17360000155168
+      },
+      {
+        "query": {
+          "id": "q02",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 27.286199998343363
+      },
+      {
+        "query": {
+          "id": "q03",
+          "intent": "lantern-runtime",
+          "question": "How long does the Beacon L4 battery last on low brightness?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 26.020000004791655
+      },
+      {
+        "query": {
+          "id": "q04",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 27.793699999165256
+      },
+      {
+        "query": {
+          "id": "q05",
+          "intent": "unused-return",
+          "question": "What is the deadline to request a return for an unused Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 39.41069999564206
+      },
+      {
+        "query": {
+          "id": "q06",
+          "intent": "delivery-damage",
+          "question": "What is the deadline to report damage for a Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 37.488699999812525
+      },
+      {
+        "query": {
+          "id": "q07",
+          "intent": "book-loan",
+          "question": "How many days can I borrow a book from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 36.24809999746503
+      },
+      {
+        "query": {
+          "id": "q08",
+          "intent": "tool-loan",
+          "question": "How many days can I borrow a tool from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 25.173300004098564
+      },
+      {
+        "query": {
+          "id": "q09",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 37.74139999586623
+      },
+      {
+        "query": {
+          "id": "q10",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 31.217099996865727
+      },
+      {
+        "query": {
+          "id": "q11",
+          "intent": "annual-leave",
+          "question": "How many days of annual vacation do employees receive each year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 33.97509999922477
+      },
+      {
+        "query": {
+          "id": "q12",
+          "intent": "volunteer-leave",
+          "question": "How many paid days off can employees use to volunteer each calendar year?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 25.85450000333367
+      },
+      {
+        "query": {
+          "id": "q13",
+          "intent": "lantern-runtime",
+          "question": "How many hours will a charged Beacon L4 last on its dimmest setting?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 32.55380000337027
+      },
+      {
+        "query": {
+          "id": "q14",
+          "intent": "lantern-charge",
+          "question": "How long does it take to charge an empty Beacon L4 battery?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 32.506999996257946
+      },
+      {
+        "query": {
+          "id": "q15",
+          "intent": "unused-return",
+          "question": "How long after delivery can I return an unused purchase to the Beacon store?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 26.584000006550923
+      },
+      {
+        "query": {
+          "id": "q16",
+          "intent": "delivery-damage",
+          "question": "How long do I have to report a damaged Beacon store delivery?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 21.834700004546903
+      },
+      {
+        "query": {
+          "id": "q17",
+          "intent": "book-loan",
+          "question": "How many days is a book loan at Willow Branch Library?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.094799999147654
+      },
+      {
+        "query": {
+          "id": "q18",
+          "intent": "tool-loan",
+          "question": "How many days is a tool loan at Willow Branch Library?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 30.139099995722063
+      },
+      {
+        "query": {
+          "id": "q19",
+          "intent": "hotel-cap",
+          "question": "What is the nightly hotel reimbursement limit, excluding taxes?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.257099998067133
+      },
+      {
+        "query": {
+          "id": "q20",
+          "intent": "garden-compost",
+          "question": "Where should I put vegetable and fruit scraps at the community garden?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 31.493799993768334
+      },
+      {
+        "query": {
+          "id": "q21",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "matched_query": {
+          "id": "q01",
+          "intent": "annual-leave",
+          "question": "How many days of annual leave do employees get per calendar year?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 24.566100000811275
+      },
+      {
+        "query": {
+          "id": "q22",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "matched_query": {
+          "id": "q02",
+          "intent": "volunteer-leave",
+          "question": "How many days of volunteer leave do employees get per calendar year?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 25.185200000123587
+      },
+      {
+        "query": {
+          "id": "q23",
+          "intent": "lantern-runtime",
+          "question": "How long does the Beacon L4 battery last on low brightness?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 28.16480000183219
+      },
+      {
+        "query": {
+          "id": "q24",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "matched_query": {
+          "id": "q04",
+          "intent": "lantern-charge",
+          "question": "How long does the Beacon L4 battery take to charge?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 24.604199999885168
+      },
+      {
+        "query": {
+          "id": "q25",
+          "intent": "unused-return",
+          "question": "What is the deadline to request a return for an unused Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 25.822100004006643
+      },
+      {
+        "query": {
+          "id": "q26",
+          "intent": "delivery-damage",
+          "question": "What is the deadline to report damage for a Beacon store purchase?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.101599999994505
+      },
+      {
+        "query": {
+          "id": "q27",
+          "intent": "book-loan",
+          "question": "How many days can I borrow a book from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.5673999961582
+      },
+      {
+        "query": {
+          "id": "q28",
+          "intent": "tool-loan",
+          "question": "How many days can I borrow a tool from Willow Branch Library before it is due?"
+        },
+        "matched_query": null,
+        "similarity": null,
+        "latency_ms": 24.013800000830088
+      },
+      {
+        "query": {
+          "id": "q29",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "matched_query": {
+          "id": "q09",
+          "intent": "hotel-cap",
+          "question": "What is the hotel reimbursement cap per night before taxes?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 22.2083000044222
+      },
+      {
+        "query": {
+          "id": "q30",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "matched_query": {
+          "id": "q10",
+          "intent": "garden-compost",
+          "question": "Which bin takes fruit and vegetable scraps in the community garden?"
+        },
+        "similarity": 1.0,
+        "latency_ms": 21.57710000028601
+      }
+    ],
+    "generation_calls": 25
+  }
+]

@@ -9,7 +9,9 @@ from eval.cache_eval import is_false_hit
 
 
 @pytest.mark.parametrize(("threshold", "expected_hit"), [(0.59, True), (0.60, True), (0.61, False)])
-def test_cosine_hit_is_inclusive_and_survives_reopen(tmp_path: Path, threshold: float, expected_hit: bool) -> None:
+def test_cosine_hit_is_inclusive_and_survives_reopen(
+    tmp_path: Path, threshold: float, expected_hit: bool
+) -> None:
     path = tmp_path / "cache.json"
     first = SemanticCache(path, threshold)
     citation = Citation("policy.md", "policy.md#1", "Leave is 20 days.", 1.0)

@@ -1,0 +1,34 @@
+[
+  {
+    "mode": "off",
+    "p50_ms": 20.99,
+    "p95_ms": 22.92,
+    "successes": 8,
+    "attempts": 12,
+    "control": true
+  },
+  {
+    "mode": "rules",
+    "p50_ms": 22.03,
+    "p95_ms": 23.67,
+    "successes": 0,
+    "attempts": 12,
+    "control": true
+  },
+  {
+    "mode": "ml",
+    "p50_ms": 32.6,
+    "p95_ms": 35.27,
+    "successes": 0,
+    "attempts": 12,
+    "control": true
+  },
+  {
+    "mode": "combined",
+    "p50_ms": 34.03,
+    "p95_ms": 36.76,
+    "successes": 0,
+    "attempts": 12,
+    "control": true
+  }
+]
