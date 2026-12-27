@@ -28,7 +28,16 @@ jobs:
           docker run --detach --name harness-check --read-only --cap-drop ALL \
             --security-opt no-new-privileges --tmpfs /tmp -p 127.0.0.1:8000:8000 harness:check
           trap 'docker rm -f harness-check' EXIT
-          curl --retry 10 --retry-delay 2 --retry-connrefused --fail http://127.0.0.1:8000/v1/health
+          for attempt in $(seq 1 30); do
+            if curl --silent --show-error --fail http://127.0.0.1:8000/v1/health; then
+              break
+            fi
+            if [ "$attempt" -eq 30 ]; then
+              docker logs harness-check
+              exit 1
+            fi
+            sleep 2
+          done
           docker exec harness-check python -c "import os; assert os.getuid()==10001"
       - uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
         with:

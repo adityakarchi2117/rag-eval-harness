@@ -2,7 +2,10 @@ FROM python:3.11-slim
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 HF_HOME=/home/harness/models
 WORKDIR /srv
 COPY requirements.txt .
-RUN python -m pip install --no-cache-dir --upgrade pip==26.3.1 \
+RUN apt-get update \
+    && apt-get install --no-install-recommends -y libgomp1 ca-certificates \
+    && rm -rf /var/lib/apt/lists/* \
+    && python -m pip install --no-cache-dir --upgrade pip==26.3.1 \
     && python -m pip install --no-cache-dir torch==2.14.1 --index-url https://download.pytorch.org/whl/cpu \
     && python -m pip install --no-cache-dir -r requirements.txt \
     && useradd --create-home --uid 10001 harness \
